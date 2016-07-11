@@ -30,6 +30,13 @@ const fib = new List(0, 1, 1, 3);
 const tail = fib.tail; // => List(1, 1, 3)
 ```
 
+### .length
+Gets the length of the List
+```javascript
+const fib = new List(0, 1, 1, 3);
+const length = fib.length; // => 4
+```
+
 ### .add(element)
 Adds an element to the end of the List.
 

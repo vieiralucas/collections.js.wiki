@@ -4,7 +4,7 @@
 import { List } from 'collections.js';
 
 // CommonJS
-var List = require('collections').List;
+var List = require('collections.js').List;
 ```
 
 ### Initialization

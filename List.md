@@ -37,7 +37,7 @@ const fib = new List(0, 1, 1, 3);
 const length = fib.length; // => 4
 ```
 
-### .add(element)
+### .push(element)
 Adds an element to the end of the List.
 
 ```javascript
